@@ -21,7 +21,8 @@ A User is a user
 - "Author" (`User`) - The person who made the message
 - "Date" (`"Unix Timestamp"`) - Unix timestamp of message publication
 - "Votes" (`int`) - The sum of all votes for the post
-- "Reply" (`Message`) - Message being replied to [see discord replies], default to thread question [in which case do not show message being replied to].
+- "Reply" (`UUIDv4`) - UUID of the message being replied to [see discord replies], default to thread question [in which case do not show message being replied to].
+- "Content" (`string`) - The actual content of the message
 - "Hidden" (`bool`) - If a message has been "deleted" by an instructor, hiding it from view. Note this does not actually remove the message from the system, nor can it be modified or deleted if true.
 
 **NOTES**:
@@ -36,7 +37,7 @@ A User is a user
 - "Community Award" `&Message` - The message given the community award, that is the message with the most votes
 - "Author Award" `&Message` - The message given the author award, that is the message which the author chooses as the best answer they were given
 - "Instructor Award" `&Message` - The message given the instructor award, that is the message certified as correct by an instructor
-- "Tags" (`string`) - The tags associated with this post. Tags are pre-defined at a system level and can either be added or not, users cannot set custom tags on posts.
+- "Tags" (`[]string`) - The tags associated with this post. Tags are pre-defined at a system level and can either be added or not, users cannot set custom tags on posts.
 
 **NOTES:**
 
