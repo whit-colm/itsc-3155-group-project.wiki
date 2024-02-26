@@ -1,3 +1,3 @@
-- [Objects](/wiki/Objects)
-- [Endpoints](/wiki/Endpoints)
-  - [GET `/threads/`](/wiki/GET-.threads.)
+- [Objects]([[Objects]])
+- [Endpoints]([[Endpoints]])
+  - [GET `/threads/`]([[GET-.threads.]])
