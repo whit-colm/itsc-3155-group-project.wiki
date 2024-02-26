@@ -4,7 +4,7 @@ A reference for the location of all endpoints, expected requests, and expected r
 
 > **WARNING**: Request to curl require a domain, we do not have one yet. The askhole URL will be `askhole.example.tld` for demonstration purposes, but be aware this does not link to anything.
 
-## Notes regarding JSON
+# Notes regarding JSON
 
 JSON is a key-value structured data format which is to be used to communicate between client and server. Keys are always strings but values can be one of the below types. 
 
@@ -51,3 +51,6 @@ When accessing JSON, it uses a path based on keys similar to a file path (think 
 
 ---
 
+# Endpoints
+
+under construction; see sidebar (NOT PAGES LIST)
