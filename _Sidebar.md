@@ -1,3 +1,3 @@
-- [Objects]([[Objects]])
-- [Endpoints]([[Endpoints]])
-  - [GET `/threads/`]([[GET-.threads.]])
+- [Objects](Objects)
+- [Endpoints](Endpoints)
+  - [GET `/threads/`](GET-.threads.)
