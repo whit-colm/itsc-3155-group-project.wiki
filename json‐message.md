@@ -117,7 +117,7 @@ The example hash is simply the sha3-256 of the user's ID (`emuster2`), however i
 </details>
 
 <details>
-<summary>Message is not question, is not shown as anonymous, and is shown as hidden</summary>
+<summary><strong>Message is not question, is not shown as anonymous, and is shown as hidden</strong></summary>
 
 The `author.uid` is the reserved value `HiddenMessageUser`, the `votes` are null, and the `body` is the empty string.
 
