@@ -43,7 +43,7 @@ Type: `application/json`
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `id` | `string` | yes | Parsable UUID | The unique ID of the message. |
-| `threadID` | `string` | yes | Parable UUID | The unique ID of the thread the message is posted in. For the question, this and `id` are the same. |
+| `threadID` | `string` | yes | Parsable UUID | The unique ID of the thread the message is posted in. For the question, this and `id` are the same. |
 | `author` | `object` | yes | see author sub-sub object | Information regarding author of the thread |
 | `date` | `number` | yes | - | The [UNIX Timestamp](https://en.wikipedia.org/wiki/Unix_time) (i.e. number of seconds since 01 Jan, 1970 UTC) of the creation of the message. |
 | `votes` | `number` | no | >= 0 | Number of votes on the post. Questions do not get voted on and will always return null. |
