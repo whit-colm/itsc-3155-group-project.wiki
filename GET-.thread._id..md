@@ -29,39 +29,13 @@ Type: `application/json`
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `title` | `string` | yes | - | The title of the thread
-| `question` | `object` | yes | see below | the question at the top of the thread. See the message sub-object below. |
-| `responses` | `[]object` | yes | - | An array of all responses (messages) to the question. See the message sub-object below. |
+| `title` | `string` | yes | - | The title of the thread |
+| `question` | `object` | yes | [`message`](json-message) | the question at the top of the thread. |
+| `responses` | `[]object` | yes | <code>[]<a href='json-message'>message</a></code> | An array of all responses (`message`s) to the question. |
 | `communityAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
 | `authorAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
 | `instructorAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "instructor award". |
 | `tags` | `[]string` | yes | [tags](GET-.objs.tags.) | A tag notes the topic of the post, such as language used and class section. | 
-
-<details>
-<summary><code>message</code> sub-object</summary>
-
-| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
-|:--:|:--|--:|:--|:--|
-| `id` | `string` | yes | Parsable UUID | The unique ID of the message. |
-| `threadID` | `string` | yes | Parsable UUID | The unique ID of the thread the message is posted in. For the question, this and `id` are the same. |
-| `author` | `object` | yes | see author sub-sub object | Information regarding author of the thread |
-| `date` | `number` | yes | - | The [UNIX Timestamp](https://en.wikipedia.org/wiki/Unix_time) (i.e. number of seconds since 01 Jan, 1970 UTC) of the creation of the message. |
-| `votes` | `number` | no | >= 0 | Number of votes on the post. Questions do not get voted on and will always return null. |
-| `content` | `string` | yes | - | The text of the message comment. |
-| `hidden` | `boolean` | yes | - | If the message has been hidden due to potential violations of conduct. If set, then a message's content, author, and votes fields will be default values for all users other than the OP of the hidden message, IAs, Instructors, and Administrators. |
-
-<details>
-<summary><code>author</code> sub-sub-object</summary>
-
-| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
-|:--:|:--|--:|:--|:--|
-| `uid` | `string` | yes | [User ID](GET-.user._id.) or sha256 | The user ID of the author, if the question was asked anonymously or was hidden, it may instead be a hash to allow multiple comments from the same anonymous user to be linked to one another without de-anonymizing them. |
-| `displayname` | `string` | no | - | The display name of the author (e.g. "John Doe"). Not sent in the event the user cannot de-anonymize users/view hidden messages respectively. |
-| `pronouns` | `string` | no | - | Chosen pronouns of the user, anonymous users will always have they/them pronouns. |
-
-</details>
-
-</details>
 
 
 ### Examples
