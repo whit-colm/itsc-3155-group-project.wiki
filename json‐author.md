@@ -13,7 +13,7 @@ The `author` is a common object used which encodes information about the author 
 # Examples
 
 <details>
-<summary>Author is not shown as anonymous, their message is not shown as hidden.</summary>
+<summary><strong>Author is not shown as anonymous, their message is not shown as hidden.</strong></summary>
 
 ```json
 {
@@ -26,7 +26,7 @@ The `author` is a common object used which encodes information about the author 
 </details>
 
 <details>
-<summary>Author is shown as anonymous, their message is not shown as hidden.</summary>
+<summary><strong>Author is shown as anonymous, their message is not shown as hidden.</strong></summary>
 
 ```json
 {
@@ -38,11 +38,11 @@ The `author` is a common object used which encodes information about the author 
 </details>
 
 <details>
-<summary>Author's message is shown as hidden.</summary>
+<summary><strong>Author's message is shown as hidden.</strong></summary>
 
 ```json
 {
-    "uid": "HiddenMessageUser",
+    "uid": "HiddenMessageUser"
 }
 ```
 
