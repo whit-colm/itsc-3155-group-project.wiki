@@ -9,5 +9,5 @@
 ## Threads
   
 - [GET `/threads/`](GET-.threads.)
-- [POST `/threads/new/](POST-.threads.new.)
+- [POST `/threads/new/`](POST-.threads.new.)
 - [GET `/thread/:id/`](GET-.threads._id.)
