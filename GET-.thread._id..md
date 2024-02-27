@@ -1,12 +1,12 @@
 # GET `/thread/:id`
 
-Get a thread by its unique identifier (ID)
+Get a thread by its unique identifier (UUID)
 
 # Request
 
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
-| `id` | string | yes | - | The ID of the thread |
+| `id` | string | yes | - | The UUID of the thread |
 
 ### Example
 
@@ -32,22 +32,22 @@ Type: `application/json`
 | `title` | `string` | yes | - | The title of the thread |
 | `question` | `object` | yes | [`message`](json-message) | the question at the top of the thread. |
 | `responses` | `[]object` | yes | <code>[]<a href='json-message'>message</a></code> | An array of all responses (`message`s) to the question. |
-| `communityAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
-| `authorAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
-| `instructorAward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "instructor award". |
-| `tags` | `[]string` | yes | [tags](GET-.objs.tags.) | A tag notes the topic of the post, such as language used and class section. | 
+| `communityaward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
+| `authoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
+| `instructoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "instructor award". |
+| `tags` | `[]string` | yes | [`tags`](GET-.objs.tags.) | The selected tags for the post. | 
 
 
-### Examples
+### Example
 
 <details>
 <summary><b>Professor/Administrator view</b></summary>
 
-Professors de-anonymize users and can see hidden messages.
+Professors de-anonymize users and can see hidden messages. Please see the common [`message`](json-message) object for more info.
 
 ```json
 {
-    "title": "Help with JSON",
+    "title": "Help with JSON in Python",
     "anonymous": true,
     "question": {
         "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
@@ -60,7 +60,7 @@ Professors de-anonymize users and can see hidden messages.
         "date": 1708985368,
         "votes": 0,
         "reply": null,
-        "content": "Proin pulvinar eget mauris nec faucibus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. In nec eros vitae nibh posuere cursus nec eu metus.",
+        "content": "Quisque ut aliquam orci. Mauris luctus lectus nec ultrices auctor.",
         "hidden": false
     },
     "responses": [
@@ -71,7 +71,7 @@ Professors de-anonymize users and can see hidden messages.
                 "uid": "emuster2",
                 "displayname": "Erika Mustermann",
                 "pronouns": "she/her"
-            }
+            },
             "date": 1708985767,
             "votes": 2,
             "reply": null,
@@ -106,241 +106,11 @@ Professors de-anonymize users and can see hidden messages.
             "hidden": false
         }
     ],
-    "communityAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "authorAward": "d831b43e-ea68-4194-8b07-49660148c07b"
-    "instructorAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
+    "communityaward": "62ad4157-4094-4394-86e4-251e7d995b3a",
+    "authoraward": "d831b43e-ea68-4194-8b07-49660148c07b",
+    "instructoraward": "62ad4157-4094-4394-86e4-251e7d995b3a",
     "tags": [
-        "ITSC-3155",
-        "Java",
-        "JSON"
-    ]
-}
-```
-</details>
-
-<details>
-<summary><b>IA view</b></summary>
-
-Instructional assistants (tutors, TAs) will see anonymized users, but can still see hidden messages.
-
-```json
-{
-    "title": "Help with JSON",
-    "anonymous": true,
-    "question": {
-        "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "author": {
-            "uid": "sha3-256:156423b16d1663fe52c544bcaef5a9ef3c5bc1e78395fc15342655ba99580486",
-            "pronouns": "they/them"
-        },
-        "date": 1708985368,
-        "votes": 0,
-        "reply": null,
-        "content": "Proin pulvinar eget mauris nec faucibus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. In nec eros vitae nibh posuere cursus nec eu metus.",
-        "hidden": false
-    },
-    "responses": [
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "emuster2",
-                "displayname": "Erika Mustermann",
-                "pronouns": "she/her"
-            }
-            "date": 1708985767,
-            "votes": 2,
-            "reply": null,
-            "content": "Phasellus sit amet auctor mi. Pellentesque euismod vulputate commodo.",
-            "hidden": true
-        },
-        {
-            "id": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "sorudai0",
-                "displayname": "Seán Ó Rudaí",
-                "pronouns": "they/them"
-            },
-            "date": 1708986722,
-            "votes": 1,
-            "reply": null,
-            "content": "Nunc et felis vitae ligula accumsan lobortis pharetra sit amet enim. Etiam sit amet augue sit amet massa semper tristique.",
-            "hidden": false
-        },
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "jperez4",
-                "displayname": "Juan Pérez"
-            },
-            "date": 1708985767,
-            "votes": 4,
-            "reply": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "content": "Sed neque lorem, tempor non vestibulum ultricies, ullamcorper nec neque.",
-            "hidden": false
-        }
-    ],
-    "communityAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "authorAward": "d831b43e-ea68-4194-8b07-49660148c07b"
-    "instructorAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "tags": [
-        "ITSC-3155",
-        "Java",
-        "JSON"
-    ]
-}
-```
-</details>
-
-<details>
-<summary><b>Student view (<i>not</i> OP)</b></summary>
-
-Students will see anonymous users and cannot see hidden messages.
-
-```json
-{
-    "title": "Help with JSON",
-    "anonymous": true,
-    "question": {
-        "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "author": {
-            "uid": "sha3-256:156423b16d1663fe52c544bcaef5a9ef3c5bc1e78395fc15342655ba99580486",
-            "pronouns": "they/them"
-        },
-        "date": 1708985368,
-        "votes": 0,
-        "reply": null,
-        "content": "Proin pulvinar eget mauris nec faucibus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. In nec eros vitae nibh posuere cursus nec eu metus.",
-        "hidden": false
-    },
-    "responses": [
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "sha3-256:38e7e2882df68eff57455263b35f3340a38a22f6e891772b019e5653eb969907",
-            },
-            "date": 1708985767,
-            "votes": 2,
-            "reply": null,
-            "content": "",
-            "hidden": true
-        },
-        {
-            "id": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "sorudai0",
-                "displayname": "Seán Ó Rudaí",
-                "pronouns": "they/them"
-            },
-            "date": 1708986722,
-            "votes": 1,
-            "reply": null,
-            "content": "Nunc et felis vitae ligula accumsan lobortis pharetra sit amet enim. Etiam sit amet augue sit amet massa semper tristique.",
-            "hidden": false
-        },
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "jperez4",
-                "displayname": "Juan Pérez"
-            },
-            "date": 1708985767,
-            "votes": 4,
-            "reply": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "content": "Sed neque lorem, tempor non vestibulum ultricies, ullamcorper nec neque.",
-            "hidden": false
-        }
-    ],
-    "communityAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "authorAward": "d831b43e-ea68-4194-8b07-49660148c07b"
-    "instructorAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "tags": [
-        "ITSC-3155",
-        "Java",
-        "JSON"
-    ]
-}
-```
-</details>
-
-<details>
-<summary><b>Student view (OP)</b></summary>
-
-Students who are the OP of the thread will see their authorship, but cannot see hidden messages.
-
-```json
-{
-    "title": "Help with JSON",
-    "anonymous": true,
-    "question": {
-        "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "author": {
-            "uid": "josmith8",
-            "displayname": "John Smith",
-            "pronouns": "he/him"
-        },
-        "date": 1708985368,
-        "votes": 0,
-        "reply": null,
-        "content": "Proin pulvinar eget mauris nec faucibus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. In nec eros vitae nibh posuere cursus nec eu metus.",
-        "hidden": false
-    },
-    "responses": [
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "sha3-256:38e7e2882df68eff57455263b35f3340a38a22f6e891772b019e5653eb969907",
-            },
-            "date": 1708985767,
-            "votes": 2,
-            "reply": null,
-            "content": "",
-            "hidden": true
-        },
-        {
-            "id": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "sorudai0",
-                "displayname": "Seán Ó Rudaí",
-                "pronouns": "they/them"
-            },
-            "date": 1708986722,
-            "votes": 1,
-            "reply": null,
-            "content": "Nunc et felis vitae ligula accumsan lobortis pharetra sit amet enim. Etiam sit amet augue sit amet massa semper tristique.",
-            "hidden": false
-        },
-        {
-            "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-            "author": {
-                "uid": "jperez4",
-                "displayname": "Juan Pérez"
-            },
-            "date": 1708985767,
-            "votes": 4,
-            "reply": "d831b43e-ea68-4194-8b07-49660148c07b",
-            "content": "Sed neque lorem, tempor non vestibulum ultricies, ullamcorper nec neque.",
-            "hidden": false
-        }
-    ],
-    "communityAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "authorAward": "d831b43e-ea68-4194-8b07-49660148c07b"
-    "instructorAward": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "tags": [
-        "ITSC-3155",
-        "Java",
-        "JSON"
+        "Python"
     ]
 }
 ```
