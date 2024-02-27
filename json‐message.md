@@ -10,7 +10,7 @@ The `message` is a common object used which encodes information about a message 
 | `threadID` | `string` | yes | Parsable UUID | The unique ID of the thread the message is posted in. `threadID = id` when the message is the thread's question. |
 | `author` | `object` | yes | [`author`](json-author) | The author of the message |
 | `date` | `number` | yes | - | The UNIX timestamp of the message's publication |
-| `votes` | `number` | no | >= 0 | Number of votes on the post. Questions do not get voted on and will always return null. |
+| `votes` | `number` | no | `>= 0` | Number of votes on the post. Questions do not get voted on and will always return null. |
 | `body` | `string` | yes | - | The text of the message comment. Will be empty string if message is hidden. |
 | `hidden` | `boolean` | yes | - | If the message has been hidden due to potential violations of conduct. If set, then a message's body, author, and votes fields will be default values for all users other than the OP of the hidden message, IAs, Instructors, and Administrators. |
 
