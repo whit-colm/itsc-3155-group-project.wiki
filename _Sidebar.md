@@ -1,6 +1,11 @@
 # API Reference
 
-# [Object Endpoints](Objects)
+# [Objects](Objects)
+
+- [author](json-author)
+- [message](json-message)
+
+## Object Endpoints
 
 - [GET `/objs/tags/`](GET-.objs.tags.)
 
