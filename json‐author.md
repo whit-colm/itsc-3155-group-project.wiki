@@ -14,6 +14,7 @@ The `author` is a common object used which encodes information about the author 
 
 <details>
 <summary>Author is not shown as anonymous, their message is not shown as hidden.</summary>
+
 ```json
 {
     "uid": "josmith8",
@@ -21,23 +22,28 @@ The `author` is a common object used which encodes information about the author 
     "pronouns": "he/him"
 }
 ```
+
 </details>
 
 <details>
 <summary>Author is shown as anonymous, their message is not shown as hidden.</summary>
+
 ```json
 {
     "uid": "sha3-256:156423b16d1663fe52c544bcaef5a9ef3c5bc1e78395fc15342655ba99580486",
     "pronouns": "they/them"
 }
 ```
+
 </details>
 
 <details>
 <summary>Author's message is shown as hidden.</summary>
+
 ```json
 {
     "uid": "HiddenMessageUser",
 }
 ```
+
 </details>
