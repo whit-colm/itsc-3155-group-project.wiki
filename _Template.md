@@ -57,7 +57,9 @@ Lorem ipsum dolor sit amet
 ### Examples
 
 <details>
-<summary><strong>Example</strong></summary>
+<summary><strong>Scenario</strong></summary>
+
+Lorem ipsum
 
 ```json
 {
@@ -78,11 +80,22 @@ Catch-all return code
 ### Examples
 
 <details>
-<summary><strong>Example</strong></summary>
+<summary><strong>Corrupted JSON</strong></summary>
 
 ```json
 {
     "error": "InvalidRequest"
+}
+```
+</details>
+
+<details>
+<summary><strong>No token sent in request</strong></summary>
+
+```json
+{
+    "error": "InvalidToken",
+    "message": "Request did not have authorization."
 }
 ```
 </details>
