@@ -11,14 +11,14 @@
 
 ## Object Endpoints
 
-- [GET `/objs/tags/`](GET-.objs.tags.)
-- [GET `/objs/uid/`](GET-.objs.uid.)
+- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/objs/tags/`](GET-.objs.tags.)
+- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/objs/uid/`](GET-.objs.uid.)
 
 # [User Endpoints](Endpoints)
 
 ## Threads
   
-- [GET `/threads/`](GET-.threads.)
-- [POST `/threads/new/`](POST-.threads.new.)
-- [GET `/thread/{threadID}/`](GET-.thread._id.)
-- [POST `/thread/{threadID}/new/`](POST-.thread._threadID.new.)
+- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/threads/`](GET-.threads.)
+- [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/threads/new/`](POST-.threads.new.)
+- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/thread/{threadID}/`](GET-.thread._id.)
+- [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/thread/{threadID}/new/`](POST-.thread._threadID.new.)
