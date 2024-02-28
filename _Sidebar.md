@@ -1,5 +1,8 @@
 # API Reference
 
+- [JSON Syntax and Types](comment-json-notes)
+- [base64 - what it is and when to use it](comment-base64-discussion)
+
 # [Objects](Objects)
 
 - [author](json-author)
@@ -10,7 +13,7 @@
 - [GET `/objs/tags/`](GET-.objs.tags.)
 
 # [User Endpoints](Endpoints)
-  
+
 ## Threads
   
 - [GET `/threads/`](GET-.threads.)
