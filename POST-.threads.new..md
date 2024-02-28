@@ -11,7 +11,7 @@ Post a new thread (question) into the feed.
 | `title` | `string` | yes | - | The title of the thread. Cannot be blank. |
 | `body` | `string` | yes | - | The body of the thread. Cannot be blank. |
 | `anonymous` | `boolean` | yes | false | If the thread's OP should be shown as anonymous. |
-| `tags` | `[]string` | yes | - | A list of [tags](GET-.objs.tags.) for the post, tags not in the system list will be ignored, at least one must be included. |
+| `tags` | `array` | yes | `[]string` | A list of [`tags`](GET-.objs.tags.) for the post, tags not in the system list will be ignored, at least one must be included. |
 
 ## Example:
 
