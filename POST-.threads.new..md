@@ -36,6 +36,7 @@ curl -L -i -X POST 'https://askhole.example.tld/threads/new' \
     ]
 }
 ```
+
 </details>
 
 # Responses
