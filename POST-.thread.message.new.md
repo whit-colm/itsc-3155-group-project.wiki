@@ -53,7 +53,7 @@ Returns the posted message
 
 ### Examples
 <details>
-<summary><strong>Thread from above request (assume barer token is for Juan Pérez)</strong></summary>
+<summary><strong>Thread from above request (assume barer token is for Juan Pérez [i.e. "SnVhbiBQw6lyZXo"])</strong></summary>
 
 ```json
 {
@@ -61,7 +61,7 @@ Returns the posted message
     "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
     "author": {
         "uid": "jperez4",
-        "displayname": "Juan Pérez"
+        "displayname": "SnVhbiBQw6lyZXo"
     },
     "date": 1708985767,
     "votes": 0,
