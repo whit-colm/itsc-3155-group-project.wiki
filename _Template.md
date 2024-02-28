@@ -45,8 +45,11 @@ Type: `application/json`
 
 - 200 OK
 - 400 Bad Request
+- 401 Unauthorized 
+- 403 Forbidden
+- 404 Not found
 
-### 200 OK
+## 200 OK
 
 Lorem ipsum dolor sit amet
 
@@ -74,7 +77,6 @@ Catch-all return code
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `error` | `string` | yes | `InvalidRequest`, `InvalidToken` | The error type |
 | `message` | `string` | no | - | Additional errors notes |
 
 ### Examples
@@ -84,18 +86,67 @@ Catch-all return code
 
 ```json
 {
-    "error": "InvalidRequest"
+    "message": "JSON could not be parsed"
 }
 ```
 </details>
 
+## 401 Unauthorized
+
+Sent when no token was sent or the token sent was invalid
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `message` | `string` | no | - | Additional errors notes |
+
+### Examples
+
 <details>
-<summary><strong>No token sent in request</strong></summary>
+<summary><strong>No token was sent in header</strong></summary>
 
 ```json
 {
-    "error": "InvalidToken",
-    "message": "Request did not have authorization."
+    "message": "No token associated with request"
+}
+```
+</details>
+
+## 403 Forbidden
+
+The request was understood, but the token included with the request does not have permission
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `permission` | `number` | yes | permission octal | Required permission set to perform operation |
+
+### Examples
+
+<details>
+<summary><strong>Student makes request which requires Instructor permissions</strong></summary>
+
+```json
+{
+    "permission": 4
+}
+```
+</details>
+
+## 403 Not found
+
+The 
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `id` | `string` | no | - | Missing resource |
+
+### Examples
+
+<details>
+<summary><strong>Resource "foobar" was requested but does not exist.</strong></summary>
+
+```json
+{
+    "id": "foobar"
 }
 ```
 </details>
