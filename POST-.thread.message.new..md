@@ -1,4 +1,4 @@
-# POST `/thread/message/new`
+# POST `/thread/message/new/`
 
 > API Version: `askhole.dotfile.sh/v0alpha0`
 
