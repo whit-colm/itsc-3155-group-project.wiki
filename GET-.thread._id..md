@@ -1,4 +1,4 @@
-# GET `/thread/:id`
+# GET `/thread/{threadID}/`
 
 Get a thread by its unique identifier (UUID)
 
@@ -6,7 +6,7 @@ Get a thread by its unique identifier (UUID)
 
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
-| `id` | string | yes | - | The UUID of the thread |
+| `threadID` | string | yes | - | The UUID of the thread |
 
 ### Example
 
