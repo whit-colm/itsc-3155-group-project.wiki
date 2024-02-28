@@ -1,4 +1,4 @@
-# POST `/threads/{threadID}/{msgID}/vote/`
+# POST `/thread/{threadID}/{msgID}/vote/`
 
 > API Version: `askhole.dotfile.sh/v0alpha0`
 
@@ -122,6 +122,59 @@ Catch-all return code
 {
     "error": "InvalidToken",
     "message": "Request not authenticated"
+}
+```
+</details>
+
+## 401 Unauthorized
+
+Sent if the message is either a question or has been hidden. No user can vote on a question.
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+
+### Examples
+
+<details>
+<summary><strong>User voted on a question</strong></summary>
+
+```json
+{}
+```
+
+(Intentionally left empty)
+
+</details>
+
+## 404 Not Found
+
+Sent if no thread or message with provided ID exists.
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `error` | `string` | yes | `InvalidThread`, `InvalidMessage` | The missing element |
+| `uuid` | `string` | yes | Parseable UUID | The UUID of the missing component |
+
+### Examples
+
+<details>
+<summary><strong>Thread does not exist</strong></summary>
+
+```json
+{
+    "error": "InvalidThread",
+    "uuid": "7badb517-ffc0-46bb-851d-a059b4e2a8c8"
+}
+```
+</details>
+
+<details>
+<summary><strong>Thread exists, message does not</strong></summary>
+
+```json
+{
+    "error": "InvalidMessage",
+    "uuid": "62ad4157-4094-4394-86e4-251e7d995b3a"
 }
 ```
 </details>
