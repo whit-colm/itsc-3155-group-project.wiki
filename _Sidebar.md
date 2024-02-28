@@ -11,10 +11,10 @@
 
 ## Object Endpoints
 
+- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/objs/profile/`](GET-.objs.profile.)
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/objs/tags/`](GET-.objs.tags.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/objs/tags/new/`](POST-.objs.tags.new.)
 - [![DELETE](https://img.shields.io/badge/DELETE%20-%20%23F93E3E?style=flat-square) `/objs/tags/{tag}/`](DELETE-.objs.tags._tag.)
-- [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/objs/uid/`](GET-.objs.uid.)
 
 # [User Endpoints](Endpoints)
 
