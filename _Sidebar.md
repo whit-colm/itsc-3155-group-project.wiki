@@ -1,7 +1,8 @@
 # API Reference
 
 - [JSON Syntax and Types](comment-json-notes)
-- [base64 - what it is and when to use it](comment-base64-discussion)
+- [Base64 - what it is and when to use it](comment-base64-discussion)
+- [Two types of request parameters](comment-request-parameters)
 
 # [Objects](Objects)
 
