@@ -19,6 +19,6 @@
 ## Threads
   
 - [GET `/threads/`](GET-.threads.)
-- [POST `/threads/message/new/`](POST-.threads.message.new.)
 - [POST `/threads/new/`](POST-.threads.new.)
-- [GET `/thread/:id/`](GET-.thread._id.)
+- [GET `/thread/{threadID}/`](GET-.thread._id.)
+- [POST `/thread/{threadID}/new/`](POST-.thread._threadID.new.)
