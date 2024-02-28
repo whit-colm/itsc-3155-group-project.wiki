@@ -131,9 +131,9 @@ The request was understood, but the token included with the request does not hav
 ```
 </details>
 
-## 403 Not found
+## 404 Not found
 
-The 
+The requested resource was not found by the server.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
