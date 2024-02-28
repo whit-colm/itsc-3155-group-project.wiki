@@ -24,3 +24,4 @@
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/threads/new/`](POST-.threads.new.)
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/thread/{threadID}/`](GET-.thread._id.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/thread/{threadID}/new/`](POST-.thread._threadID.new.)
+- [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/thread/{threadID}/{msgID}/vote`](POST-.thread._threadID._msgID.new.)
