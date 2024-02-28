@@ -37,6 +37,7 @@ curl -L -i -X GET 'https://askhole.example.tld/url/{foo}/?bar=zop' \
     "baz": true
 }
 ```
+</details>
 
 # Responses
 
