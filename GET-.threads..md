@@ -9,7 +9,7 @@ Get a list of most recent threads in reverse chronological order.
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
 | `offset` | `number` | no | 0 | The offset of posts to be fetched, 0 being the most recent. |
-| `limit` | `number` | no | 16 | The number of posts to be fetched, starting from the offset. **Must be in range `>= 1` to `<= 64`** |
+| `limit` | `number` | no | 20 | The number of posts to be fetched, starting from the offset. **Must be in range `>= 1` to `<= 100`** |
 
 ## Example:
 
@@ -151,7 +151,7 @@ Catch-all return code
 ### Examples
 
 <details>
-<summary>limit is set to 65</summary>
+<summary>limit is set to 250 (note max is 100)</summary>
 
 ```json
 {
