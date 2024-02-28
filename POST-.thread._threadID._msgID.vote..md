@@ -17,7 +17,7 @@ Change the vote on a message.
 
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
-| `vote` | `boolean` | yes | true | The new value to vote (`true` adds the vote, `false` removes the vote) |
+| `vote` | `boolean` | no | true | The new value to vote (`true` adds the vote, `false` removes the vote) |
 
 ## Example:
 
