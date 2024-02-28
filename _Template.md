@@ -1,4 +1,4 @@
-# METHOD `/url/{foo}`/
+# METHOD `/url/{foo}/`
 
 > API Version: `askhole.dotfile.sh/v0alpha0`
 
