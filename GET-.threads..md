@@ -43,8 +43,8 @@ A thread summary is a summary of a thread, intended to be embedded in the main t
 |:--:|:--|--:|:--|:--|
 | `threadID` | `string` | yes | Parseable UUID | The ID of the thread |
 | `author` | `object` | yes | [`author`](json-author) | The author of the thread
-| `title` | `string` | yes | - | A base64 encoded string of the title of the thread |
-| `bodyshort` | `string` | yes | - | a basse64 encoded string of the first 64 characters of the question's message body. |
+| `title` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) Title of the thread |
+| `bodyshort` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) First 64 characters [when decoded] of the question's message body. |
 | `date` | `number` | yes | - | The UNIX timestamp of the thread's publication |
 | `tags` | `array` | yes | `[]string` | The [`tags`](GET-.objs.tags.) on the thread. |
 | `lastinteraction` | `object` | no | `lastinteraction` | See last interaction sub-sub-object. Not included if no such object exists |
@@ -59,7 +59,7 @@ The last interaction sub-object is intended to show interaction with the thread.
 | `id` | `string` | yes | Parseable UUID | The UUID of the message.
 | `author` | `object` | yes | [`author`](json-author) | The message's author. |
 | `date` | `number` | yes | - | The UNIX timestamp the message's publication. |
-| `bodyshort` | `string` | yes | - | A base64 encoded string of the first 32 characters of the message's body. |
+| `bodyshort` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The first 32 characters [when decoded] of the message's body. |
 
 </details>
 </details>
