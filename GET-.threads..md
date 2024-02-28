@@ -16,7 +16,7 @@ Get a list of most recent threads in reverse chronological order.
 ```bash
 curl -L -i -X GET 'https://askhole.example.tld/threads/?offset=0&limit=3' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <VALID TOKEN>'
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
@@ -43,14 +43,14 @@ A thread summary is a summary of a thread, intended to be embedded in the main t
 |:--:|:--|--:|:--|:--|
 | `threadID` | `string` | yes | Parseable UUID | The ID of the thread |
 | `author` | `object` | yes | [`author`](json-author) | The author of the thread
-| `title` | `string` | yes | - | The title of the thread |
-| `bodyshort` | `string` | yes | - | The first 64 characters of the question's message body. |
+| `title` | `string` | yes | - | A base64 encoded string of the title of the thread |
+| `bodyshort` | `string` | yes | - | a basse64 encoded string of the first 64 characters of the question's message body. |
 | `date` | `number` | yes | - | The UNIX timestamp of the thread's publication |
 | `tags` | `array` | yes | `[]string` | The [`tags`](GET-.objs.tags.) on the thread. |
 | `lastinteraction` | `object` | no | `lastinteraction` | See last interaction sub-sub-object. Not included if no such object exists |
 
 <details>
-<summary><code>lastinteraction</code> sub-sub-object.</summary>
+<summary><code>lastinteraction</code> sub<sup>2</sup>-object.</summary>
 
 The last interaction sub-object is intended to show interaction with the thread. It is a summary of the most recent, non-hidden message submitted to the thread. If no further messages have been sent, or the only messages in the thread are hidden, this object will not be sent.
 
@@ -59,7 +59,7 @@ The last interaction sub-object is intended to show interaction with the thread.
 | `id` | `string` | yes | Parseable UUID | The UUID of the message.
 | `author` | `object` | yes | [`author`](json-author) | The message's author. |
 | `date` | `number` | yes | - | The UNIX timestamp the message's publication. |
-| `bodyshort` | `string` | yes | - | The first 32 characters of the message's body. |
+| `bodyshort` | `string` | yes | - | A base64 encoded string of the first 32 characters of the message's body. |
 
 </details>
 </details>
@@ -75,11 +75,11 @@ The last interaction sub-object is intended to show interaction with the thread.
             "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
             "author": {
                 "uid": "josmith8",
-                "displayname": "John Smith",
-                "pronouns": "he/him"
+                "displayname": "Sm9obiBTbWl0aA==",
+                "pronouns": "aGUvaGlt"
             },
-            "title": "Help with JSON in Python",
-            "bodyshort": "Quisque ut aliquam orci. Mauris luctus lectus nec ultrices aucto",
+            "title": "SGVscCB3aXRoIEpTT04gaW4gUHl0aG9u",
+            "bodyshort": "UXVpc3F1ZSB1dCBhbGlxdWFtIG9yY2kuIE1hdXJpcyBsdWN0dXMgbGVjdHVzIG5lYyB1bHRyaWNlcyBhdWN0bw==",
             "date": 1708985368,
             "tags": [
                 "Python"
@@ -88,21 +88,21 @@ The last interaction sub-object is intended to show interaction with the thread.
                 "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
                 "author": {
                     "uid": "jperez4",
-                    "displayname": "Juan Pérez"
+                    "displayname": "SnVhbiBQw6lyZXo="
                 },
                 "date": 1708985767,
-                "bodyshort": "Sed neque lorem, tempor non vest"
+                "bodyshort": "U2VkIG5lcXVlIGxvcmVtLCB0ZW1wb3Igbm9uIHZlc3Q="
             }
         },
         {
             "threadID": "c529af0a-6e24-48d2-82fa-e2051795af41",
             "author": {
                 "uid": "meiwang2",
-                "displayname": "Meili Wang (王美丽)",
-                "pronouns": "she/her"
+                "displayname": "TWVpbGkgV2FuZyAo546L576O5Li9KQ==",
+                "pronouns": "c2hlL2hlcg=="
             },
-            "title": "Confused about merge sort",
-            "bodyshort": "Donec scelerisque ante at molestie molestie. Proin ultrices eget",
+            "title": "Q29uZnVzZWQgYWJvdXQgbWVyZ2Ugc29ydA==",
+            "bodyshort": "RG9uZWMgc2NlbGVyaXNxdWUgYW50ZSBhdCBtb2xlc3RpZSBtb2xlc3RpZS4gUHJvaW4gdWx0cmljZXMgZWdldA==",
             "date": 1708982509,
             "tags": [
                 "Java",
@@ -114,10 +114,10 @@ The last interaction sub-object is intended to show interaction with the thread.
             "threadID": "fe07ea65-3840-404b-94b5-d998fb9d3107",
             "author": {
                 "uid": "sha3-256:88229aed6505e6158188a08ab47b78451e1b1a1693e2301237ac496695e88082",
-                "pronouns": "they/them"
+                "pronouns": "dGhleS90aGVt"
             },
-            "title": "How do I initialize an int?",
-            "bodyshort": "Donec rutrum purus sem. Donec et sagittis elit, et maximus arcu.",
+            "title": "SG93IGRvIEkgbWFrZSBhbiBpbnQ/",
+            "bodyshort": "RG9uZWMgcnV0cnVtIHB1cnVzIHNlbS4gRG9uZWMgZXQgc2FnaXR0aXMgZWxpdCwgZXQgbWF4aW11cyBhcmN1Lg==",
             "date": 1708980376,
             "tags": [
                 "Java",
@@ -127,11 +127,11 @@ The last interaction sub-object is intended to show interaction with the thread.
                 "id": "c301994f-8845-43a8-86dd-9fa3718b3a8a",
                 "author": {
                     "uid": "amsharma9",
-                    "displayname": "Aman Sharma",
-                    "pronouns": "it/its"
+                    "displayname": "QW1hbiBTaGFybWE=",
+                    "pronouns": "aXQvaXRz"
                 },
                 "date": 1708980496,
-                "bodyshort": "Donec eu sagittis leo. Morbi imp"
+                "bodyshort": "RG9uZWMgZXUgc2FnaXR0aXMgbGVvLiBNb3JiaSBpbXA="
             }
         }
     ]
