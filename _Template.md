@@ -22,7 +22,7 @@ Lorem ipsum dolor sit amet
 ## Example:
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/url/{foo}/?bar=zop' \
+curl -L -i -X METHOD 'https://askhole.example.tld/url/{foo}/?bar=zop' \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
