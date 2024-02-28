@@ -1,4 +1,4 @@
-# METHOD `/url/`
+# METHOD `/url/{foo}`
 
 > API Version: `askhole.dotfile.sh/v0alpha0`
 
@@ -6,16 +6,36 @@ Lorem ipsum dolor sit amet
 
 # Request
 
+## URL Parameters
+
+| **Property** | **Default** | **Description** |
+|:--:|:--|:--|
+| `{foo}` | - | A path parameter |
+| `?bar` | qux | A query parameter |
+
+## JSON Parameters
+
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
-| `foo` | string | no | "" | Lorem ipsum dolor sit amet|
+| `baz` | `boolean` | yes | true | Lorem ipsum dolor sit amet |
 
 ## Example:
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/url/?foo' \
+curl -L -i -X GET 'https://askhole.example.tld/url/{foo}/?bar=zop' \
+    -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <TOKEN>'
+    -H 'Authorization: Bearer <TOKEN>' \
+    -d '{"baz" true}'
+```
+
+<details>
+<summary>Beautified version of above JSON</summary>
+
+```json
+{
+    "baz": true
+}
 ```
 
 # Responses
@@ -27,29 +47,41 @@ Type: `application/json`
 
 ### 200 OK
 
+Lorem ipsum dolor sit amet
+
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `bar` | `boolean` | yes | - | Lorem ipsum dolor sit amet |
 
-### Example
+### Examples
+
+<details>
+<summary><strong>Example</strong></summary>
 
 ```json
 {
     "bar": true
 }
 ```
+</details>
 
 ## 400 Bad Request
+
+Catch-all return code
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `error` | `string` | yes | `InvalidRequest`, `InvalidToken` | The error type |
 | `message` | `string` | no | - | Additional errors notes |
 
-### Example
+### Examples
+
+<details>
+<summary><strong>Example</strong></summary>
 
 ```json
 {
     "error": "InvalidRequest"
 }
 ```
+</details>
