@@ -11,7 +11,7 @@ Get a thread by its unique identifier (UUID)
 ### Example
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a059b4e2a8c8 \
+curl -L -i -X GET 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a059b4e2a8c8/ \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
 ```
@@ -29,8 +29,8 @@ Type: `application/json`
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `title` | `string` | yes | - | The title of the thread |
-| `question` | `object` | yes | [`message`](json-message) | the question at the top of the thread. |
+| `title` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The title of the thread |
+| `question` | `object` | yes | [`message`](json-message) | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) the question at the top of the thread. |
 | `responses` | `[]object` | yes | <code>[]<a href='json-message'>message</a></code> | An array of all responses (`message`s) to the question. |
 | `communityaward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
 | `authoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
