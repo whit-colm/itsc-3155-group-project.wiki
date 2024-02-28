@@ -1,4 +1,4 @@
-# GET `/objs/uid`
+# GET `/objs/uid/`
 
 > API Version: `askhole.dotfile.sh/v0alpha0`
 
