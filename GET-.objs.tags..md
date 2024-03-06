@@ -21,17 +21,18 @@ curl -L -i -X GET 'https://askhole.example.tld/objs/tags/' \
 Type: `application/json`
 
 - 200 OK
-- 400 Bad Request
+- 401 Unauthorized
 
 ### 200 OK
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `tags` | `[]string` | yes | - | A list of all defined tags. |
+| `tags` | `array` | yes | - | A list of all defined tags. |
 
 ### Examples
+
 <details>
-<summary>Example</summary>
+<summary>Example tags</summary>
 
 ```json
 {
@@ -42,6 +43,26 @@ Type: `application/json`
         "Java",
         "Python"
     ]
+}
+```
+</details>
+
+## 401 Unauthorized
+
+Sent when no token was sent or the token sent was invalid
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `message` | `string` | no | - | Additional errors notes |
+
+### Examples
+
+<details>
+<summary><strong>No token was sent in header</strong></summary>
+
+```json
+{
+    "message": "No token associated with request"
 }
 ```
 </details>
