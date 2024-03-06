@@ -117,7 +117,7 @@ The request was understood, but the token included with the request does not hav
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `permission` | `number` | yes | permission octal | Required permission set to perform operation |
+| `permission` | `number` | yes | [permission octal](comment-permissions) | Required permission set to perform operation |
 
 ### Examples
 
