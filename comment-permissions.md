@@ -1,11 +1,5 @@
 # Permissions Overview
 
-**UNDER CONSTRUCTION**
-
-Octals!
-
----
-
 All requests made to the server must include an authorization token. For demonstration purposes, this token is assumed already authenticated. The associated user will have the following roles:
 
 - Instructor
