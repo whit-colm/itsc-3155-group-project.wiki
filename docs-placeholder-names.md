@@ -1,0 +1,21 @@
+- John Smith (*`Sm9obiBTbWl0aA`*)
+  - `josmith8`
+  - *he/him* (*`aGUvaGlt`*)
+- Erika Mustermann (*`RXJpa2EgTXVzdGVybWFubg`*)
+  - `emuster2`
+  - *she/her* (*`c2hlL2hlcg`*)
+- Seán Ó Rudaí (*`U2XDoW4gw5MgUnVkYcOt`*)
+  - `sorudai0`
+  - *they/them* (*`dGhleS90aGVt`*)
+- Juan Pérez (*`SnVhbiBQw6lyZXo`*)
+  - `jperez4`
+  - *no pronouns*
+- Meili Wang (王美丽) (*`TWVpbGkgV2FuZyAo546L576O5Li9KQ`*)
+  - `meiwang1`
+  - *zie/hir* (*`emllL2hpcg`*)
+- Aman Sharma (*`QW1hbiBTaGFybWE`*)
+  - `amsharma9`
+  - *it/its* (*`aXQvaXRz`*)
+- Fulan Al-Fulani (*`RnVsYW4gQWwtRnVsYW5p`*)
+  - `ffulani7`
+  - *any pronouns* (*`YW55IHByb25vdW5z`*)
