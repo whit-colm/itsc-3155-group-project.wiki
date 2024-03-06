@@ -6,13 +6,13 @@ All requests made to the server must include an authorization token. For demonst
 - IA
 - Student
 
-Users have an **octal** associated with them, a number 0-7 which determines their abilities within the system. The reason is 3 roles can be represented as 3 bits of data.
+Users have an **octal** associated with them, a number 0-7 which determines their abilities within the system. The reason is 3 roles can be represented as 3 binary bits of data.
 
 ```
-000
-││└─ "Student" access
-│└── "IA" access
-└─── "Instructor" access
+0b000
+  ││└─ "Student" access
+  │└── "IA" access
+  └─── "Instructor" access
 ```
 
 A user with only student permissions will have permissions in binary `0b001` -> 1 in decimal. A user with the Instructor and Student roles would have permissions `0b101` -> 5 in decimal.
