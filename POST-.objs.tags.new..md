@@ -21,7 +21,7 @@ None
 ## Example:
 
 ```bash
-curl -L -i -X METHOD 'https://askhole.example.tld/objs/tags/new/' \
+curl -L -i -X POST 'https://askhole.example.tld/objs/tags/new/' \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
