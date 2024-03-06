@@ -1,6 +1,6 @@
 # METHOD `/url/{foo}/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Lorem ipsum dolor sit amet
 
