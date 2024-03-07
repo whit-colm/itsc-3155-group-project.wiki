@@ -18,7 +18,7 @@ The `author` is a common object used which encodes information about the author 
 ```json
 {
     "uid": "josmith8",
-    "displayname": "Sm9obiBTbWl0aA==",
+    "displayname": "Sm9obiBTbWl0aA",
     "pronouns": "aGUvaGlt"
 }
 ```
