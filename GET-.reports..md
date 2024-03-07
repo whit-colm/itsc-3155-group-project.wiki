@@ -36,18 +36,100 @@ Lorem ipsum dolor sit amet
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `bar` | `boolean` | yes | - | Lorem ipsum dolor sit amet |
+| `reports` | `array` | yes | <code>[]<a href='json-report'>report</a></code> | The requested list of reports |
 
 ### Examples
 
 <details>
-<summary><strong>Scenario</strong></summary>
+<summary><strong>Offset is 0, request is 3</strong></summary>
 
 Lorem ipsum
 
 ```json
 {
-    "bar": true
+    "reports": [
+        {
+            "id": "353753c5-788f-4a7f-aecf-852ccaf829c3",
+            "message": {
+                "id": "953cc747-99a7-4f12-a137-5a607d89bfbb",
+                "threadID": "da0bbfe7-4e14-4687-93f4-ff0a3778dff2",
+                "author": {
+                    "uid": "josmith8",
+                    "displayname": "Sm9obiBTbWl0aA",
+                    "pronouns": "aGUvaGlt"
+                },
+                "date": 1709769559,
+                "votes": 1,
+                "reply": null,
+                "content": "IElkIGxlbyBpbiB2aXRhZSB0dXJwaXMuIEVsZW1lbnR1bSBmYWNpbGlzaXMgbGVvIHZlbCBmcmluZ2lsbGEgZXN0IHVsbGFtY29ycGVyIGVnZXQuIEFsaXF1YW0gc2VtIGZyaW5naWxsYSB1dCBtb3JiaSB0aW5jaWR1bnQgYXVndWUgaW50ZXJkdW0gdmVsaXQu",
+                "hidden": false
+            },
+            "author": {
+                "uid": "unowen03",
+                "displayname": "VWx5c3NlcyBOYW5jeSBPd2Vu"
+            },
+            "date": 1709772090,
+            "reason": [
+                "Hate speech"
+            ],
+            "comment": "RGlhbSBtYWVjZW5hcyBzZWQgZW5pbSB1dC4"
+        },
+        {
+            "id": "7430638f-90ca-4873-a4de-93c46d48b7a4",
+            "message": {
+                "id": "26d5da04-273e-4384-b807-759484ec8ed1",
+                "threadID": "c529af0a-6e24-48d2-82fa-e2051795af41",
+                "author": {
+                    "uid": "meiwang1",
+                    "displayname": "TWVpbGkgV2FuZyAo546L576O5Li9KQ",
+                    "pronouns": "emllL2hpcg"
+                },
+                "date": 1708982509,
+                "votes": 0,
+                "reply": null,
+                "content": "RG9uZWMgc2NlbGVyaXNxdWUgYW50ZSBhdCBtb2xlc3RpZSBtb2xlc3RpZS4gUHJvaW4gdWx0cmljZXMgZWdldA",
+                "hidden": false
+            },
+            "author": {
+                "uid": "amsharma9",
+                "displayname": "QW1hbiBTaGFybWE",
+                "pronouns": "aXQvaXRz"
+            },
+            "date": 1709770560,
+            "reason": [
+                "Offensive or inappropriate behavior",
+                "Something else"
+            ],
+            "comment": "RWxlaWZlbmQgZG9uZWMgcHJldGl1bSB2dWxwdXRhdGUgc2FwaWVuIG5lYyBzYWdpdHRpcyBhbGlxdWFtIG1hbGVzdWFkYS4gRnJpbmdpbGxhIHBoYXNlbGx1cyBmYXVjaWJ1cyBzY2VsZXJpc3F1ZSBlbGVpZmVuZCBkb25lYyBwcmV0aXVtIHZ1bHB1dGF0ZSBzYXBpZW4gbmVjLg"
+        },
+        {
+            "id": "050f3866-607e-4e4f-b701-ab746f6f165e",
+            "message": {
+                "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
+                "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
+                "author": {
+                    "uid": "emuster2",
+                    "displayname": "RXJpa2EgTXVzdGVybWFubg",
+                    "pronouns": "c2hlL2hlcg"
+                },
+                "date": 1708985767,
+                "votes": 2,
+                "reply": null,
+                "content": "UGhhc2VsbHVzIHNpdCBhbWV0IGF1Y3RvciBtaS4gUGVsbGVudGVzcXVlIGV1aXNtb2QgdnVscHV0YXRlIGNvbW1vZG8u",
+                "hidden": true
+            },
+            "author": {
+                "uid": "ffulani7",
+                "displayname": "RnVsYW4gQWwtRnVsYW5p",
+                "pronouns": "YW55IHByb25vdW5z"
+            },
+            "date": 1709687964,
+            "reason": [
+                "Suspected violation of academic integrity"
+            ],
+            "comment": "RG9uZWMgdWx0cmljZXMgYXJjdSBhIHRlbGx1cyBmZXJtZW50dW0gcHVsdmluYXIuIEFsaXF1YW0gbW9sZXN0aWUgYSBudW5jIHZpdGFlIHRpbmNpZHVudC4g"
+        }
+    ]
 }
 ```
 </details>
@@ -59,18 +141,6 @@ Catch-all return code
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `message` | `string` | no | - | Additional errors notes |
-
-### Examples
-
-<details>
-<summary><strong>Corrupted JSON</strong></summary>
-
-```json
-{
-    "message": "JSON could not be parsed"
-}
-```
-</details>
 
 ## 401 Unauthorized
 
@@ -94,7 +164,7 @@ Sent when no token was sent or the token sent was invalid
 
 ## 403 Forbidden
 
-The request was understood, but the token included with the request does not have permission
+Only instructors may see reports, IAs and Students will receive a 403
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
@@ -108,26 +178,6 @@ The request was understood, but the token included with the request does not hav
 ```json
 {
     "permission": 4
-}
-```
-</details>
-
-## 404 Not found
-
-The requested resource was not found by the server.
-
-| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
-|:--:|:--|--:|:--|:--|
-| `id` | `string` | no | - | Missing resource |
-
-### Examples
-
-<details>
-<summary><strong>Resource "foobar" was requested but does not exist.</strong></summary>
-
-```json
-{
-    "id": "foobar"
 }
 ```
 </details>
