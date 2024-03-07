@@ -1,6 +1,6 @@
 # GET `/objs/reporttags/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Get a list of report tags. Report tags are attached to [reports](json-report) as a specified reason for the report.
 
