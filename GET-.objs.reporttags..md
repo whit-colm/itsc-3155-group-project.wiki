@@ -48,7 +48,7 @@ Returns the list of report tags
         "Hate speech",
         "Spam",
         "Promotion of illegal activities",
-        "Something else",
+        "Something else"
     ]
 }
 ```
