@@ -9,7 +9,7 @@
   - *they/them* (*`dGhleS90aGVt`*)
 - Juan Pérez (*`SnVhbiBQw6lyZXo`*)
   - `jperez4`
-  - *no pronouns*
+  - *-*
 - Meili Wang (王美丽) (*`TWVpbGkgV2FuZyAo546L576O5Li9KQ`*)
   - `meiwang1`
   - *zie/hir* (*`emllL2hpcg`*)
@@ -19,3 +19,6 @@
 - Fulan Al-Fulani (*`RnVsYW4gQWwtRnVsYW5p`*)
   - `ffulani7`
   - *any pronouns* (*`YW55IHByb25vdW5z`*)
+- Ulysses Nancy Owen (*`VWx5c3NlcyBOYW5jeSBPd2Vu`*)
+  - `unowen03`
+  - *-*
