@@ -93,7 +93,7 @@ Catch-all return code
 
 ## 401 Unauthorized
 
-Sent when no token was sent or the token sent was invalid
+Returned when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
