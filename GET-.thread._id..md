@@ -33,7 +33,7 @@ Type: `application/json`
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `title` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The title of the thread |
-| `question` | `object` | yes | [`message`](json-message) | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) the question at the top of the thread. |
+| `question` | `object` | yes | [`message`](json-message) | The question at the top of the thread. |
 | `responses` | `array` | yes | <code>[]<a href='json-message'>message</a></code> | An array of all responses (`message`s) to the question. |
 | `communityaward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
 | `authoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
