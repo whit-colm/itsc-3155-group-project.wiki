@@ -25,7 +25,7 @@ The `author` is a common object used which encodes information about the author 
 
 
 <details>
-<summary>A visualization with the base64 has been decoded</summary>
+<summary>A visualization where the base64 has been decoded</summary>
 
 **FOR DEMONSTRATION PURPOSES ONLY. YOU MUST SEND BASE64 WHEN SPECIFIED**
 
