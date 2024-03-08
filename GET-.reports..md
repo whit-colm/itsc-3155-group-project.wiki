@@ -1,6 +1,6 @@
 # GET `/reports/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Get a chronological list of the most recent reports
 
@@ -18,7 +18,7 @@ Get a chronological list of the most recent reports
 ```bash
 curl -L -i -X METHOD 'https://askhole.example.tld/reports?offset=0&limit=3' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <TOKEN>' \
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
@@ -32,7 +32,7 @@ Type: `application/json`
 
 ## 200 OK
 
-Lorem ipsum dolor sit amet
+The request returns 0/`?limit` reports starting at the most recent + `?offset`.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
@@ -43,7 +43,7 @@ Lorem ipsum dolor sit amet
 <details>
 <summary><strong>Offset is 0, request is 3</strong></summary>
 
-Lorem ipsum
+While full reports are sent (in contrast to [`/threads/`](GET-.threads.), it probably isn't the wisest idea to display all the provided data in the feed.
 
 ```json
 {
@@ -136,19 +136,19 @@ Lorem ipsum
 
 ## 400 Bad Request
 
-Catch-all return code
+Catch-all return code.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ## 401 Unauthorized
 
-Sent when no token was sent or the token sent was invalid
+Sent when no token was sent or the token sent was invalid.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
@@ -164,7 +164,7 @@ Sent when no token was sent or the token sent was invalid
 
 ## 403 Forbidden
 
-Only instructors may see reports, IAs and Students will receive a 403
+Only instructors may see reports, IAs and Students will receive a 403.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
