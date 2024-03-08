@@ -16,7 +16,7 @@ Get a chronological list of the most recent reports
 ## Example:
 
 ```bash
-curl -L -i -X METHOD 'https://askhole.example.tld/reports?offset=0&limit=3' \
+curl -L -i -X GET 'https://askhole.example.tld/reports?offset=0&limit=3' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
 ```
