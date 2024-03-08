@@ -17,7 +17,7 @@ None
 ```bash
 curl -L -i -X GET 'https://askhole.example.tld/objs/reporttags/' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <TOKEN>' \
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
@@ -60,7 +60,7 @@ Sent when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
