@@ -6,6 +6,12 @@ Post a new thread (question) into the feed.
 
 # Request
 
+## URL Parameters
+
+None
+
+## JSON Parameters
+
 | **Property** | **Type** | **Required** | **Default** | **Description** |
 |:--:|:--:|--:|:--|:--|
 | `title` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The title of the thread. Cannot be blank. |
