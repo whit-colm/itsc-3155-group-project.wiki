@@ -41,6 +41,7 @@ Type: `application/json`
 
 - 200 OK
 - 400 Bad Request
+- 401 Unauthorized
 - 404 Not Found
 
 ### 200 OK
@@ -49,7 +50,7 @@ Returns the posted message
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `-` | `object` | yes | [`message`](json-message) | The newly created message. |
+| `message` | `object` | yes | [`message`](json-message) | The newly created message. |
 
 ### Examples
 <details>
@@ -57,68 +58,59 @@ Returns the posted message
 
 ```json
 {
-    "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
-    "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-    "author": {
-        "uid": "jperez4",
-        "displayname": "SnVhbiBQw6lyZXo"
-    },
-    "date": 1708985767,
-    "votes": 0,
-    "reply": "d831b43e-ea68-4194-8b07-49660148c07b",
-    "content": "U2VkIG5lcXVlIGxvcmVtLCB0ZW1wb3Igbm9uIHZlc3RpYnVsdW0gdWx0cmljaWVzLCB1bGxhbWNvcnBlciBuZWMgbmVxdWUu",
-    "hidden": false
+    "message": {
+        "id": "62ad4157-4094-4394-86e4-251e7d995b3a",
+        "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
+        "author": {
+            "uid": "jperez4",
+            "displayname": "SnVhbiBQw6lyZXo"
+        },
+        "date": 1708985767,
+        "votes": 0,
+        "reply": "d831b43e-ea68-4194-8b07-49660148c07b",
+        "content": "U2VkIG5lcXVlIGxvcmVtLCB0ZW1wb3Igbm9uIHZlc3RpYnVsdW0gdWx0cmljaWVzLCB1bGxhbWNvcnBlciBuZWMgbmVxdWUu",
+        "hidden": false
+    }
 }
 ```
 </details>
 
 ## 400 Bad Request
 
-Catch-all return code
+Catch-all return code.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `error` | `string` | yes | `InvalidRequest`, `InvalidToken` | The error type |
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary><strong>bad JSON</strong></summary>
+<summary><strong>Corrupted or malformed JSON</strong></summary>
 
 ```json
 {
-    "error": "InvalidRequest"
+    "message": "JSON could not be parsed"
 }
 ```
 </details>
 
-<details>
-<summary><strong>No attached token</strong></summary>
+## 401 Unauthorized
 
-```json
-{
-    "error": "InvalidToken"
-}
-```
-</details>
-
-## 400 Bad Request
-
-Catch-all return code
+Returned when no token was sent or the token sent was invalid.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `id` | `string` | yes | Parseable UUID | The ID of the non-existent thread being messaged |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary><strong>No thread with ID exists</strong></summary>
+<summary><strong>No token was sent in header</strong></summary>
 
 ```json
 {
-    "id": "ae9d029b-603d-4b0a-87d6-9f8b784d985a"
+    "message": "No token associated with request"
 }
 ```
 </details>
