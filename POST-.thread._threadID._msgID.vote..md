@@ -1,6 +1,6 @@
 # POST `/thread/{threadID}/{msgID}/vote/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Change the vote on a message.
 
@@ -25,7 +25,7 @@ Change the vote on a message.
 curl -L -i -X POST 'https://askhole.example.tld/7badb517-ffc0-46bb-851d-a059b4e2a8c8/62ad4157-4094-4394-86e4-251e7d995b3a/vote' \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
-    -H 'Authorization: Bearer <TOKEN>'
+    -H 'Authorization: Bearer <TOKEN>' \
     -d '{"vote":true}'
 ```
 
