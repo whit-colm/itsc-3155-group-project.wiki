@@ -6,6 +6,8 @@ Delete the specified `{tag}` from the list of tags.
 
 # Request
 
+## URL Parameters
+
 | **Property** | **Default** | **Description** |
 |:--:|:--|:--|
 | `{tag}` | - | The tag to be deleted |
