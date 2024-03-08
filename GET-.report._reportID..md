@@ -17,7 +17,7 @@ Get a report by its associated reportID, useful in constructing a view for manag
 ```bash
 curl -L -i -X GET 'https://askhole.example.tld/report/050f3866-607e-4e4f-b701-ab746f6f165e/' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <TOKEN>' \
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
