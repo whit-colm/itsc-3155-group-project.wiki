@@ -6,8 +6,9 @@ Get a list of all post tags used by the server. Tags should be viewable by every
 
 # Request
 
-| **Property** | **Type** | **Required** | **Default** | **Description** |
-|:--:|:--:|--:|:--|:--|
+## URL Parameters
+
+None
 
 ## Example:
 
@@ -54,7 +55,7 @@ Sent when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
