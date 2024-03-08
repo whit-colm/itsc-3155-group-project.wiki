@@ -15,7 +15,7 @@ Delete the specified `{tag}` from the list of tags.
 ```bash
 curl -L -i -X DELETE 'https://askhole.example.tld/objs/tags/ITSC-1212/' \
     -H 'Accept: application/json' \
-    -H 'Authorization: Bearer <TOKEN>' \
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
@@ -38,7 +38,7 @@ The tag is successfully removed, the server responds with the now-removed tag.
 ### Examples
 
 <details>
-<summary><strong>Tag "ITSC-1212" has been deleted</strong></summary>
+<summary><strong>Tag `# ITSC-1212` has been deleted</strong></summary>
 
 ```json
 {
@@ -53,7 +53,7 @@ Catch-all return code
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ## 401 Unauthorized
 
@@ -61,7 +61,7 @@ Sent when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
@@ -81,7 +81,7 @@ The request was understood, but the token included with the request does not hav
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `permission` | `number` | yes | permission octal | Required permission set to perform operation |
+| `permission` | `number` | yes | [permission octal](comment-permissions) | Required permission set to perform operation |
 
 ### Examples
 
@@ -106,11 +106,11 @@ The requested resource was not found by the server.
 ### Examples
 
 <details>
-<summary><strong>Request attempted to delete non-existent tag 'foobar'.</strong></summary>
+<summary><strong>Request attempted to delete non-existent tag `# FooBar`.</strong></summary>
 
 ```json
 {
-    "tag": "foobar"
+    "tag": "FooBar"
 }
 ```
 </details>
