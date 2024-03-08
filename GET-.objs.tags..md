@@ -13,7 +13,8 @@ Get a list of all post tags used by the server. Tags should be viewable by every
 
 ```bash
 curl -L -i -X GET 'https://askhole.example.tld/objs/tags/' \
-    -H 'Accept: application/json'
+    -H 'Accept: application/json' \
+    -H 'Authorization: Bearer <TOKEN>'
 ```
 
 # Responses
