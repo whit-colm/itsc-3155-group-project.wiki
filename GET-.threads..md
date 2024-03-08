@@ -1,6 +1,6 @@
 # GET `/threads/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Get a list of most recent threads in reverse chronological order.
 
@@ -14,7 +14,7 @@ Get a list of most recent threads in reverse chronological order.
 ## Example:
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/threads/?offset=0&limit=3' \
+curl -L -i -X GET 'https://askhole.example.tld/threads?offset=0&limit=3' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
 ```
@@ -24,7 +24,7 @@ curl -L -i -X GET 'https://askhole.example.tld/threads/?offset=0&limit=3' \
 Type: `application/json`
 
 - 200 OK
-- 400 Bad Request
+- 401 Bad Request
 
 ### 200 OK
 
@@ -139,33 +139,22 @@ The last interaction sub-object is intended to show interaction with the thread.
 ```
 </details>
 
-## 400 Bad Request
+## 401 Unauthorized
 
-Catch-all return code
+Returned when no token was sent or the token sent was invalid.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `error` | `string` | yes | `InvalidRequest`, `InvalidToken` | The error type |
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary>limit is set to 250 (note max is 100)</summary>
+<summary><strong>No token was sent in header</strong></summary>
 
 ```json
 {
-    "error": "InvalidRequest"
-}
-```
-</details>
-
-<details>
-<summary>No token is provided</summary>
-
-```json
-{
-    "error": "InvalidToken"
+    "message": "No token associated with request"
 }
 ```
 </details>
