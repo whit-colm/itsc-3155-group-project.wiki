@@ -53,7 +53,7 @@ Returns the newly created [thread object](GET-.thread._id.#200-ok).
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `-` | `object` | yes | [valid `thread` object](GET-.thread._id.#200-ok) | The newly created thread object. |
+| `thread` | `object` | yes | [valid `thread` object](GET-.thread._id.#200-ok) | The newly created thread object. |
 
 ### Examples
 <details>
@@ -61,29 +61,31 @@ Returns the newly created [thread object](GET-.thread._id.#200-ok).
 
 ```json
 {
-    "title": "SGVscCB3aXRoIEpTT04gaW4gUHl0aG9u",
-    "anonymous": false,
-    "question": {
-        "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
-        "author": {
-            "uid": "josmith8",
-            "displayname": "Sm9obiBTbWl0aA",
-            "pronouns": "aGUvaGlt"
+    "thread": {
+        "title": "SGVscCB3aXRoIEpTT04gaW4gUHl0aG9u",
+        "anonymous": false,
+        "question": {
+            "id": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
+            "threadID": "7badb517-ffc0-46bb-851d-a059b4e2a8c8",
+            "author": {
+                "uid": "josmith8",
+                "displayname": "Sm9obiBTbWl0aA",
+                "pronouns": "aGUvaGlt"
+            },
+            "date": 1708985368,
+            "votes": 0,
+            "reply": null,
+            "content": "UXVpc3F1ZSB1dCBhbGlxdWFtIG9yY2kuIE1hdXJpcyBsdWN0dXMgbGVjdHVzIG5lYyB1bHRyaWNlcyBhdWN0b3Iu",
+            "hidden": false
         },
-        "date": 1708985368,
-        "votes": 0,
-        "reply": null,
-        "content": "UXVpc3F1ZSB1dCBhbGlxdWFtIG9yY2kuIE1hdXJpcyBsdWN0dXMgbGVjdHVzIG5lYyB1bHRyaWNlcyBhdWN0b3Iu",
-        "hidden": false
-    },
-    "responses": [],
-    "communityAward": null,
-    "authorAward": null,
-    "instructorAward": null,
-    "tags": [
-        "Python"
-    ]
+        "responses": [],
+        "communityAward": null,
+        "authorAward": null,
+        "instructorAward": null,
+        "tags": [
+            "Python"
+        ]
+    }
 }
 ```
 </details>
