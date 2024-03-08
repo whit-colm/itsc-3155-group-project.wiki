@@ -1,6 +1,6 @@
 # GET `/objs/profile/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Get information regarding the user associated with the given token
 
