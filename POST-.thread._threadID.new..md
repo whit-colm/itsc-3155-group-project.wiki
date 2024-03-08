@@ -15,7 +15,7 @@ Post a new message into a thread with given ID
 ## Example:
 
 ```bash
-curl -L -i -X POST 'https://askhole.example.tld/threads/message/new' \
+curl -L -i -X POST 'https://askhole.example.tld/threads/message/new/' \
     -H 'Content-Type: application/json'
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
