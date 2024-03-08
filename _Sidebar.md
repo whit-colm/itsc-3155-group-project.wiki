@@ -23,12 +23,15 @@
 
 # [User Endpoints](Endpoints)
 
-## Threads
+## Reports
 
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/reports/`](GET-.reports.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/reports/new/`](POST-.reports.new.)
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/report/{reportID}/`](GET-.report._id.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/report/{reportID}/hide/`](GET-.report._id.hide)
+
+## Threads
+
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/threads/`](GET-.threads.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/threads/new/`](POST-.threads.new.)
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/thread/{threadID}/`](GET-.thread._id.)
