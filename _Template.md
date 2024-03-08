@@ -26,7 +26,7 @@ curl -L -i -X METHOD 'https://askhole.example.tld/url/{foo}/?bar=zop' \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
-    -d '{"baz" true}'
+    -d '{"baz":true}'
 ```
 
 <details>
@@ -73,16 +73,16 @@ Lorem ipsum
 
 ## 400 Bad Request
 
-Catch-all return code
+Catch-all return code.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary><strong>Corrupted JSON</strong></summary>
+<summary><strong>Corrupted or malformed JSON</strong></summary>
 
 ```json
 {
@@ -93,11 +93,11 @@ Catch-all return code
 
 ## 401 Unauthorized
 
-Returned when no token was sent or the token sent was invalid
+Returned when no token was sent or the token sent was invalid.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
@@ -113,7 +113,7 @@ Returned when no token was sent or the token sent was invalid
 
 ## 403 Forbidden
 
-The request was understood, but the token included with the request does not have permission
+The request was understood, but the token included with the request does not have permission.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
