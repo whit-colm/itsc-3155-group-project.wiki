@@ -25,7 +25,7 @@ curl -L -i -X POST 'https://askhole.example.tld/objs/tags/new/' \
     -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
-    -d '{"tag" "Rust"}'
+    -d '{"tag":"Rust"}'
 ```
 
 <details>
@@ -64,7 +64,7 @@ Lorem ipsum
 
 ```json
 {
-    "tag": "rust"
+    "tag": "Rust"
 }
 ```
 </details>
@@ -75,7 +75,7 @@ Catch-all return code
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
@@ -95,7 +95,7 @@ Sent when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
