@@ -28,7 +28,7 @@
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/reports/`](GET-.reports.)
 - [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/reports/new/`](POST-.reports.new.)
 - [![GET](https://img.shields.io/badge/GET%20%20-%20%2361AFFE?style=flat-square) `/report/{reportID}/`](GET-.report._reportID.)
-- [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/report/{reportID}/hide/`](POST-.report._reportID.hide)
+- [![POST](https://img.shields.io/badge/POST%20%20-%20%2349CC90?style=flat-square) `/report/{reportID}/hide/`](POST-.report._reportID.hide.)
 
 ## Threads
 
