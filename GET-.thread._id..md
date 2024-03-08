@@ -13,7 +13,7 @@ Get a thread by its unique identifier (UUID)
 ## Example
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a059b4e2a8c8/ \
+curl -L -i -X GET 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a059b4e2a8c8/' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
 ```
@@ -23,7 +23,6 @@ curl -L -i -X GET 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a0
 Type: `application/json`
 
 - 200 OK
-- 400 Bad Request
 - 401 Unauthorized
 - 403 Forbidden
 - 404 Not Found
@@ -119,21 +118,13 @@ Professors de-anonymize users and can see hidden messages. Please see the common
 ```
 </details>
 
-## 400 Bad Request
-
-Catch-all return code
-
-| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
-|:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional error notes |
-
 ## 401 Unauthorized
 
 Returned when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
@@ -149,7 +140,8 @@ Returned when no token was sent or the token sent was invalid
 
 ## 403 Unauthorized
 
-In the event a thread has been hidden, students who are not the OP will be given a 403 if attempting to access the thread. Professors, TAs, and the OP of the thread will get a 200 described above.
+In the event a thread has been hidden, students who are not the OP will be given a 403 if attempting to access the thread. Professors, IAs, and the OP of the thread will get a 200 described above.
+
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `permission` | `number` | yes | [permission octal](comment-permissions) | Required permission set to perform operation |
