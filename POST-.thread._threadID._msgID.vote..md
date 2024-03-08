@@ -22,7 +22,7 @@ Change the vote on a message.
 ## Example:
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/7badb517-ffc0-46bb-851d-a059b4e2a8c8/62ad4157-4094-4394-86e4-251e7d995b3a/vote' \
+curl -L -i -X POST 'https://askhole.example.tld/7badb517-ffc0-46bb-851d-a059b4e2a8c8/62ad4157-4094-4394-86e4-251e7d995b3a/vote' \
     -H 'Accept: application/json' \
     -H 'Content-Type: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
