@@ -46,6 +46,7 @@ Type: `application/json`
 - 200 OK
 - 400 Bad Request
 - 401 Unauthorized
+- 403 Forbidden
 - 404 Not Found
 
 ### 200 OK
@@ -96,54 +97,62 @@ The vote count is unchanged.
 
 ## 400 Bad Request
 
-Catch-all return code
+Catch-all return code.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `error` | `string` | yes | `InvalidRequest`, `InvalidToken` | The error type |
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary><strong>Instead of a boolean, the request includes a number</strong></summary>
+<summary><strong>Corrupted or malformed JSON</strong></summary>
 
 ```json
 {
-    "error": "InvalidRequest"
-}
-```
-</details>
-
-<details>
-<summary><strong>Request does not include a token</strong></summary>
-
-```json
-{
-    "error": "InvalidToken",
-    "message": "Request not authenticated"
+    "message": "JSON could not be parsed"
 }
 ```
 </details>
 
 ## 401 Unauthorized
 
-Sent if the message is either a question or has been hidden. No user can vote on a question.
+Returned when no token was sent or the token sent was invalid.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary><strong>User voted on a question</strong></summary>
+<summary><strong>No token was sent in header</strong></summary>
 
 ```json
-{}
+{
+    "message": "No token associated with request"
+}
 ```
+</details>
 
-(Intentionally left empty)
+## 403 Forbidden
 
+Student attempted to vote on message which has been hidden. Only Instructors, IAs, and the message's author may see (more importantly interact) with a hidden message.
+
+| **Property** | **Type** | **Required** | **Possible Values** | **Description** |
+|:--:|:--|--:|:--|:--|
+| `permission` | `number` | yes | [permission octal](comment-permissions) | Required permission set to perform operation |
+
+### Examples
+
+<details>
+<summary><strong>Student who is not the OP attempts to vote on hidden messsage</strong></summary>
+
+```json
+{
+    "permission": 2
+}
+```
 </details>
 
 ## 404 Not Found
