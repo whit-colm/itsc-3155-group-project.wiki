@@ -1,6 +1,6 @@
 # GET `/objs/tags/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Get a list of all post tags used by the server. Tags should be viewable by everyone, and will return the same values regardless of authorization.
 
