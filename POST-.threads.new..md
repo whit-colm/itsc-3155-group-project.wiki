@@ -1,6 +1,6 @@
 # POST `/threads/new/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha0`
 
 Post a new thread (question) into the feed.
 
@@ -16,7 +16,7 @@ Post a new thread (question) into the feed.
 ## Example:
 
 ```bash
-curl -L -i -X POST 'https://askhole.example.tld/threads/new' \
+curl -L -i -X POST 'https://askhole.example.tld/threads/new/' \
     -H 'Content-Type: application/json'
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
@@ -94,12 +94,12 @@ Catch-all failure.
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
 <details>
-<summary>Incorrect or corrupted JSON</summary>
+<summary>Corrupted or malformed JSON</summary>
 
 ```json
 {
@@ -114,7 +114,7 @@ Returned when no token was sent or the token sent was invalid
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `message` | `string` | no | - | Additional errors notes |
+| `message` | `string` | no | - | Additional error notes |
 
 ### Examples
 
