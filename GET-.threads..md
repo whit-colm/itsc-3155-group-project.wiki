@@ -10,11 +10,12 @@ Get a list of most recent threads in reverse chronological order.
 |:--:|:--:|--:|:--|:--|
 | `offset` | `number` | no | 0 | The offset of posts to be fetched, 0 being the most recent. |
 | `limit` | `number` | no | 20 | The number of posts to be fetched, starting from the offset. **Must be in range `>= 1` to `<= 100`** |
+| `tags` | `string` | no | - | A comma separated list of tags. Only posts with at least one of the tags will be shown ("OR") |
 
 ## Example:
 
 ```bash
-curl -L -i -X GET 'https://askhole.example.tld/threads?offset=0&limit=3' \
+curl -L -i -X GET 'https://askhole.example.tld/threads?offset=0&limit=3&tags=Java,ITSC-1212' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>'
 ```
