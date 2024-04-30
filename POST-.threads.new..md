@@ -23,7 +23,7 @@ None
 
 ```bash
 curl -L -i -X POST 'https://askhole.example.tld/threads/new/' \
-    -H 'Content-Type: application/json'
+    -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
     -d '{"title":"SGVscCB3aXRoIEpTT04gaW4gUHl0aG9u","body":"UXVpc3F1ZSB1dCBhbGlxdWFtIG9yY2kuIE1hdXJpcyBsdWN0dXMgbGVjdHVzIG5lYyB1bHRyaWNlcyBhdWN0b3Iu","anonymous":false,"tags":["Python"]}'
