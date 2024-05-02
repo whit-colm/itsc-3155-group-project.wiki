@@ -1,6 +1,6 @@
 # `author` object
 
-> API Version: `askhole.api.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha1`
 
 The `author` is a common object used which encodes information about the author of a [`message`](json-message)
 
