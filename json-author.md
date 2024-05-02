@@ -6,7 +6,7 @@ The `author` is a common object used which encodes information about the author 
 
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
-| `uid` | `string` | yes | [User ID](GET-.objs.profile.) XOR sha256 XOR `HiddenMessageUser` | The user ID of the user, if the question was asked anonymously or was hidden, it may instead be a hash to allow multiple comments from the same anonymous user to be linked to one another without de-anonymizing them. |
+| `uid` | `string` | yes | [User ID](GET-.objs.profile.) XOR sha XOR `HiddenMessageUser` | The user ID of the user, if the question was asked anonymously or was hidden, it may instead be a hash to allow multiple comments from the same anonymous user to be linked to one another without de-anonymizing them. |
 | `displayname` | `string` | no | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The display name of the user. |
 | `pronouns` | `string` | no | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The chosen pronouns of the user. Anonymous users will always have they/them pronouns. |
 
@@ -46,7 +46,7 @@ The `author` is a common object used which encodes information about the author 
 
 ```json
 {
-    "uid": "sha3-256:156423b16d1663fe52c544bcaef5a9ef3c5bc1e78395fc15342655ba99580486",
+    "uid": "sha3-224:a3989fc88dbd2ccef64be062053db793283b4ade4ceb21d30ad34d4b",
     "pronouns": "dGhleS90aGVt"
 }
 ```
