@@ -1,6 +1,6 @@
 # `message` object
 
-> API Version: `askhole.api.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha1`
 
 The `message` is a common object used which encodes information about a message (i.e. the questions and answers on a thread)
 
@@ -11,6 +11,7 @@ The `message` is a common object used which encodes information about a message 
 | `author` | `object` | yes | [`author`](json-author) | The author of the message |
 | `date` | `number` | yes | - | The UNIX timestamp of the message's publication |
 | `votes` | `number` | no | `>= 0` | Number of votes on the post. Questions do not get voted on and will always return null. |
+| `reply` | `string` | no | Parsable UUID | The unique ID of the message being replied to. Expect the reply to almost always be in the same thread. If the original message has been deleted (not hidden), it will have a special UUID of all zeroes. |
 | `body` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) The text of the message comment. Will be empty string if message is hidden. |
 | `hidden` | `boolean` | yes | - | If the message has been hidden due to potential violations of conduct. If set, then a message's body, author, and votes fields will be default values for all users other than the OP of the hidden message, IAs, Instructors, and Administrators. |
 
