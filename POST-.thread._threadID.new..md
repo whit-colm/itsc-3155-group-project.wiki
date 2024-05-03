@@ -1,6 +1,6 @@
 # POST `/thread/{threadID}/new/`
 
-> API Version: `askhole.dotfile.sh/v0alpha0`
+> API Version: `askhole.dotfile.sh/v0alpha1`
 
 Post a new message into a thread with given ID
 
@@ -23,7 +23,7 @@ Post a new message into a thread with given ID
 
 ```bash
 curl -L -i -X POST 'https://askhole.example.tld/thread/7badb517-ffc0-46bb-851d-a059b4e2a8c8/new/' \
-    -H 'Content-Type: application/json'
+    -H 'Content-Type: application/json' \
     -H 'Accept: application/json' \
     -H 'Authorization: Bearer <TOKEN>' \
     -d '{"body":"U2VkIG5lcXVlIGxvcmVtLCB0ZW1wb3Igbm9uIHZlc3RpYnVsdW0gdWx0cmljaWVzLCB1bGxhbWNvcnBlciBuZWMgbmVxdWUu","reply":"d831b43e-ea68-4194-8b07-49660148c07b"}'
