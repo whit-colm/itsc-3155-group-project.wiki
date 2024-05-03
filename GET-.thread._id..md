@@ -39,6 +39,7 @@ Type: `application/json`
 | `communityaward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "community award". |
 | `authoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "author's award". |
 | `instructoraward` | `string` | no | Parsable UUID | The ID of the message in the thread which has the "instructor award". |
+| `anonymous` | `boolean` | yes | - | If the thread was posted anonymously. Regardless of value, the server will provide already-censored data appropriate to the permissions of the requesting user. |
 | `tags` | `array` | yes | [`tags`](GET-.objs.tags.) | The selected tags for the post. | 
 
 
