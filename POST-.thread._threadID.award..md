@@ -1,6 +1,6 @@
 # POST `/thread/{threadID}/award/`
 
-> API Version: `askhole.api.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha1`
 
 Award a message in thread with ID `{threadID}`. The type of award granted is determined by the permissions associated with the user token.
 
@@ -57,7 +57,7 @@ Returns the newly awarded message and the type of award granted
 | **Property** | **Type** | **Required** | **Possible Values** | **Description** |
 |:--:|:--|--:|:--|:--|
 | `message` | `object` | yes | - | The message receiving the award |
-| `award` | `string` | yes | `CommunityAward` XOR `AuthorAward` XOR `InstructorAward` | The type of award given. Note that no user should be able to give the `CommunityAward`. |
+| `award` | `string` | yes | `AuthorAward` XOR `InstructorAward` | The type of award given. Note that the Community Award is distributed by the system. |
 
 ### Examples
 
