@@ -1,6 +1,6 @@
 # GET `/thread/{threadID}/`
 
-> API Version: `askhole.api.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha1`
 
 Get a thread by its unique identifier (UUID)
 
