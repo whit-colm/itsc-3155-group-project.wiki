@@ -1,6 +1,6 @@
 # GET `/threads/`
 
-> API Version: `askhole.api.dotfile.sh/v0alpha0`
+> API Version: `askhole.api.dotfile.sh/v0alpha1`
 
 Get a list of most recent threads in reverse chronological order.
 
@@ -48,6 +48,7 @@ A thread summary is a summary of a thread, intended to be embedded in the main t
 | `bodyshort` | `string` | yes | - | ![B64](https://img.shields.io/badge/B64%20-%20%23d33682?style=flat-square) First 64 characters [when decoded] of the question's message body. |
 | `date` | `number` | yes | - | The UNIX timestamp of the thread's publication |
 | `tags` | `array` | yes | `[]string` | The [`tags`](GET-.objs.tags.) on the thread. |
+| `anonymous` | `boolean` | yes | - | If the thread was posted anonymously. Regardless of value, the server will provide already-censored data appropriate to the permissions of the requesting user. |
 | `lastinteraction` | `object` | no | `lastinteraction` | See last interaction sub-sub-object. Not included if no such object exists |
 
 <details>
